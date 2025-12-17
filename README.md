@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/8b4fc338-2d90-4cac-a628-ba6057b9f54c" alt="Computer Engineering" height="400" />
+  <img src="https://github.com/user-attachments/assets/90880023-8306-46c8-9938-cf17a259bb81" alt="Computer Engineering" height="400" />
 </div>
 
 <br/> <h1 align="center">Hi 👋, I'm Gencer</h1>
